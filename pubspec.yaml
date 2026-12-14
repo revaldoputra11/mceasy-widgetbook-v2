@@ -10,6 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: 1.13.0
   mceasy_widget_v2:
     path: ../mceasy-widget-v2
   widgetbook: ^3.25.0

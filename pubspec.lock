@@ -69,10 +69,10 @@ packages:
     dependency: transitive
     description:
       name: boxy
-      sha256: "42ccafe13b2893878042acc5b7e2446025328e11a3197b0bb78db42ff76aa3f0"
+      sha256: "472c54991fb620d2c4384ef408c090836d761a626ba2c171f0b5884ee0362dfd"
       url: "https://pub.dev"
     source: hosted
-    version: "2.3.0"
+    version: "2.1.2"
   build:
     dependency: transitive
     description:
@@ -585,10 +585,10 @@ packages:
     dependency: transitive
     description:
       name: image
-      sha256: bc13f61f0f5cb77936e78ae5dae3800f442718dac5d2bc4654f03c239230ed0c
+      sha256: b50b415345578583de0f1cf4c7bd389f164de0b316d890c707b41133047dbc2a
       url: "https://pub.dev"
     source: hosted
-    version: "4.13.1"
+    version: "4.5.1"
   inspector:
     dependency: transitive
     description:
@@ -726,7 +726,7 @@ packages:
     source: hosted
     version: "0.13.0"
   material_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: material_ui
       sha256: a18af9f26adffed477925df0217e9a34e0ec932c5a67cc5588a7fa1e21e1cad7
@@ -868,6 +868,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.0"
+  petitparser:
+    dependency: transitive
+    description:
+      name: petitparser
+      sha256: e26319313eacfffd9bd6050936e8f737348774320a1413df686c5568abfa14f8
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.3.0"
   platform:
     dependency: transitive
     description:
@@ -1133,10 +1141,10 @@ packages:
     dependency: transitive
     description:
       name: two_dimensional_scrollables
-      sha256: "2406f88705667b48d46bf422bd5d1f37b177de75dfb4f16ed5a22c18dfb5d43c"
+      sha256: "59b3ae2432f40779f0cd4a2727a50db92600f262b7abe56be4ffe39cba845644"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.8"
+    version: "0.5.7"
   typed_data:
     dependency: transitive
     description:
@@ -1313,6 +1321,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
+  xml:
+    dependency: transitive
+    description:
+      name: xml
+      sha256: "971043b3a0d3da28727e40ed3e0b5d18b742fa5a68665cca88e74b7876d5e025"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.6.1"
   yaml:
     dependency: transitive
     description:

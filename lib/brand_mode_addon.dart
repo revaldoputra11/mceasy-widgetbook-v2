@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mceasy_widget_v2/presentation/atoms/theme/mceasy_theme.dart';
 import 'package:mceasy_widget_v2/presentation/atoms/theme/mceasy_theme_data.dart';
 import 'package:widgetbook/widgetbook.dart';
@@ -22,24 +22,55 @@ class BrandModeAddon extends WidgetbookAddon<({String brand, bool dark})> {
 
   @override
   List<Field> get fields => [
-        ObjectDropdownField<String>(name: 'brand', values: kBrands.keys.toList(), initialValue: kBrands.keys.first),
-        ObjectDropdownField<String>(name: 'mode', values: _modes, initialValue: _modes.first),
-      ];
+    ObjectDropdownField<String>(
+      name: 'brand',
+      values: kBrands.keys.toList(),
+      initialValue: kBrands.keys.first,
+    ),
+    ObjectDropdownField<String>(
+      name: 'mode',
+      values: _modes,
+      initialValue: _modes.first,
+    ),
+  ];
 
   @override
   ({String brand, bool dark}) valueFromQueryGroup(Map<String, String> group) =>
-      (brand: valueOf<String>('brand', group)!, dark: valueOf<String>('mode', group) == 'Dark');
+      (
+        brand: valueOf<String>('brand', group)!,
+        dark: valueOf<String>('mode', group) == 'Dark',
+      );
 
   @override
-  Widget buildUseCase(BuildContext context, Widget child, ({String brand, bool dark}) setting) {
-    final theme = METhemeFactory.fromConfig(kBrands[setting.brand]!, dark: setting.dark);
-    return METhemeScope(
-      data: theme,
-      child: Theme(
-        data: setting.dark ? METheme.dark(theme) : METheme.light(theme),
-        child: Scaffold(
-          backgroundColor: theme.colorScheme.background,
-          body: Center(child: SingleChildScrollView(padding: const EdgeInsets.all(16), child: child)),
+  Widget buildUseCase(
+    BuildContext context,
+    Widget child,
+    ({String brand, bool dark}) setting,
+  ) {
+    final theme = METhemeFactory.fromConfig(
+      kBrands[setting.brand]!,
+      dark: setting.dark,
+    );
+    // Widgetbook.material memakai MaterialApp bawaan Flutter; widget material_ui butuh MaterialLocalizations miliknya sendiri.
+    return Localizations.override(
+      context: context,
+      delegates: const [
+        DefaultMaterialLocalizations.delegate,
+        DefaultWidgetsLocalizations.delegate,
+      ],
+      child: METhemeScope(
+        data: theme,
+        child: Theme(
+          data: setting.dark ? METheme.dark(theme) : METheme.light(theme),
+          child: Scaffold(
+            backgroundColor: theme.colorScheme.background,
+            body: Center(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.all(16),
+                child: child,
+              ),
+            ),
+          ),
         ),
       ),
     );
