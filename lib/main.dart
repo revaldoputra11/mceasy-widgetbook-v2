@@ -17,15 +17,18 @@ class McEasyWidgetbook extends StatelessWidget {
   Widget build(BuildContext context) {
     return Widgetbook.material(
       addons: [
-        DeviceFrameAddon(devices: [Devices.ios.iPhone13, Devices.android.samsungGalaxyS20, Devices.ios.iPad]),
+        DeviceFrameAddon(devices: [Devices.ios.iPhone13, Devices.android.samsungGalaxyS20, Devices.ios.iPad], initialDevice: Devices.ios.iPhone13),
         BrandModeAddon(),
         TextScaleAddon(min: 1.0, max: 2.0),
         CodeAddon(),
       ],
       directories: [
+        WidgetbookCategory(name: 'Docs', children: [
+          _c('Welcome', u.readme),
+        ]),
         WidgetbookCategory(name: 'Foundation', children: [
           _c('Pallets', u.pallets),
-          _c('Dark check', u.darkCheck),
+          // _c('Dark check', u.darkCheck),
           _c('METext', u.text),
         ]),
         WidgetbookCategory(name: 'Buttons', children: [
