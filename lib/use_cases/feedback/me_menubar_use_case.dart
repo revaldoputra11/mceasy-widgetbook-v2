@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgetbook/widgetbook.dart';
 import 'package:mceasy_widget_v2/presentation/molecules/menu/me_context_menu.dart';
 import 'package:mceasy_widget_v2/presentation/molecules/menu/me_menubar.dart';
@@ -21,18 +21,18 @@ Widget menubar(BuildContext c) {
         child: MEMenubar(
           selectOnHover: selectOnHover,
           items: [
-            MEMenubarItem(child: const Text('File'), items: [
+            MEMenubarItem(items: [
               item('New', shortcut: '⌘N'),
               item('Open', shortcut: '⌘O'),
               item('Save', shortcut: '⌘S'),
               item('Export', enabled: false),
-            ]),
-            MEMenubarItem(child: const Text('Edit'), items: [
+            ], child: const Text('File')),
+            MEMenubarItem(items: [
               item('Cut', shortcut: '⌘X'),
               item('Copy', shortcut: '⌘C'),
               item('Paste', shortcut: '⌘V'),
-            ]),
-            MEMenubarItem(child: const Text('View'), items: [item('Zoom in'), item('Zoom out')]),
+            ], child: const Text('Edit')),
+            MEMenubarItem(items: [item('Zoom in'), item('Zoom out')], child: const Text('View')),
           ],
         ),
       ),

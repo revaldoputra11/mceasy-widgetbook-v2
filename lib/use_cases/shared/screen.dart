@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// BrandModeAddon wraps use-cases in Center + scroll view with 16px padding
 /// (unbounded height). A Scaffold needs a bounded box, so give it the full

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mceasy_widget_v2/presentation/molecules/breadcrumb/me_breadcrumb.dart';
 
 Widget breadcrumb(BuildContext c) => SizedBox(
@@ -9,11 +9,11 @@ Widget breadcrumb(BuildContext c) => SizedBox(
           MEBreadcrumbLink(onPressed: () {}, child: const Text('Home')),
           const MEBreadcrumbEllipsis(),
           MEBreadcrumbDropdown(
-            child: const Text('Components'),
             items: [
               MEBreadcrumbDropMenuItem(onPressed: () {}, child: const Text('Documentation')),
               MEBreadcrumbDropMenuItem(onPressed: () {}, child: const Text('Themes')),
             ],
+            child: const Text('Components'),
           ),
           const Text('Breadcrumb'),
         ]),

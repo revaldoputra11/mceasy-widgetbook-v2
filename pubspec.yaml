@@ -4,22 +4,24 @@ publish_to: none
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.5.4 <4.0.0"
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: 1.13.0
   mceasy_widget_v2:
     path: ../mceasy-widget-v2
-  widgetbook: ^3.4.0
-  widgetbook_annotation: ^3.2.0
+  widgetbook: ^3.25.0
+  widgetbook_annotation: ^3.11.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^4.0.0
-  widgetbook_generator: ^3.4.0
-  build_runner: ^2.4.0
+  flutter_lints: ^6.0.0
+  widgetbook_generator: ^3.24.0
+  build_runner: ^2.16.0
 
 flutter:
   uses-material-design: true

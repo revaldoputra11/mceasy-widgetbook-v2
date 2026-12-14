@@ -8,6 +8,7 @@ export 'data_display/me_item_use_case.dart';
 export 'data_display/me_list_tile_use_case.dart';
 export 'data_display/me_separator_use_case.dart';
 export 'data_display/me_table_use_case.dart';
+export 'docs/readme_use_case.dart';
 export 'feedback/me_alert_use_case.dart';
 export 'feedback/me_dialog_use_case.dart';
 export 'feedback/me_loader_circular_use_case.dart';
