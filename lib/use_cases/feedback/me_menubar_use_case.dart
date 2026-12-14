@@ -1,0 +1,41 @@
+import 'package:flutter/material.dart';
+import 'package:widgetbook/widgetbook.dart';
+import 'package:mceasy_widget_v2/presentation/molecules/menu/me_context_menu.dart';
+import 'package:mceasy_widget_v2/presentation/molecules/menu/me_menubar.dart';
+import '../shared/screen.dart';
+
+Widget menubar(BuildContext c) {
+  final selectOnHover = c.knobs.boolean(label: 'Select on hover', initialValue: true);
+  MEContextMenuItem item(String t, {String? shortcut, bool enabled = true}) => MEContextMenuItem(
+        enabled: enabled,
+        trailing: shortcut == null ? null : Text(shortcut),
+        onPressed: () {},
+        child: Text(t),
+      );
+  return screen(
+    c,
+    Align(
+      alignment: Alignment.topCenter,
+      child: Padding(
+        padding: const EdgeInsets.only(top: 48),
+        child: MEMenubar(
+          selectOnHover: selectOnHover,
+          items: [
+            MEMenubarItem(child: const Text('File'), items: [
+              item('New', shortcut: '⌘N'),
+              item('Open', shortcut: '⌘O'),
+              item('Save', shortcut: '⌘S'),
+              item('Export', enabled: false),
+            ]),
+            MEMenubarItem(child: const Text('Edit'), items: [
+              item('Cut', shortcut: '⌘X'),
+              item('Copy', shortcut: '⌘C'),
+              item('Paste', shortcut: '⌘V'),
+            ]),
+            MEMenubarItem(child: const Text('View'), items: [item('Zoom in'), item('Zoom out')]),
+          ],
+        ),
+      ),
+    ),
+  );
+}
