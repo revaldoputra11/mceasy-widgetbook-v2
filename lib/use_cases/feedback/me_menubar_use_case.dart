@@ -21,18 +21,18 @@ Widget menubar(BuildContext c) {
         child: MEMenubar(
           selectOnHover: selectOnHover,
           items: [
-            MEMenubarItem(child: const Text('File'), items: [
+            MEMenubarItem(items: [
               item('New', shortcut: '⌘N'),
               item('Open', shortcut: '⌘O'),
               item('Save', shortcut: '⌘S'),
               item('Export', enabled: false),
-            ]),
-            MEMenubarItem(child: const Text('Edit'), items: [
+            ], child: const Text('File')),
+            MEMenubarItem(items: [
               item('Cut', shortcut: '⌘X'),
               item('Copy', shortcut: '⌘C'),
               item('Paste', shortcut: '⌘V'),
-            ]),
-            MEMenubarItem(child: const Text('View'), items: [item('Zoom in'), item('Zoom out')]),
+            ], child: const Text('Edit')),
+            MEMenubarItem(items: [item('Zoom in'), item('Zoom out')], child: const Text('View')),
           ],
         ),
       ),

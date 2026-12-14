@@ -9,11 +9,11 @@ Widget breadcrumb(BuildContext c) => SizedBox(
           MEBreadcrumbLink(onPressed: () {}, child: const Text('Home')),
           const MEBreadcrumbEllipsis(),
           MEBreadcrumbDropdown(
-            child: const Text('Components'),
             items: [
               MEBreadcrumbDropMenuItem(onPressed: () {}, child: const Text('Documentation')),
               MEBreadcrumbDropMenuItem(onPressed: () {}, child: const Text('Themes')),
             ],
+            child: const Text('Components'),
           ),
           const Text('Breadcrumb'),
         ]),
